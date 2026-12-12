@@ -1,8 +1,7 @@
 venv/
-.venv/
 __pycache__/
-*.py[cod]
+probe_frames/
+backup/
+notes_out/
+strokes.json
 .env
-.env.*
-!.env.example
-.vscode/

@@ -1,0 +1,4 @@
+light,frames,hand_found_pct,proc_fps,camera_fps,mediapipe_ms_median,mediapipe_ms_p95,tp,fp,fn,tn,precision,recall,f1,f2,accuracy,specificity,stroke_breaks_per_min,stray_strokes_per_min,cues_missed,cues_total,guard_s,pinch_ratio_median,pinch_ratio_p90,open_ratio_p10,late_pen_downs,pinch_cues
+bright,1445,100.0,16.26,16.3,18.11,19.09,359,0,154,539,1.0,0.6998,0.8234,0.7445,0.8536,1.0,0.0,0.0,3,41,0.6,0.1722,0.1877,0.9221,16,20
+dim,1410,100.0,15.87,16.2,18.11,19.44,344,0,153,523,1.0,0.6922,0.8181,0.7376,0.85,1.0,8.71,0.0,4,41,0.6,0.1519,0.5519,0.5539,8,20
+normal,1462,100.0,16.46,16.8,18.05,19.17,503,0,8,539,1.0,0.9843,0.9921,0.9874,0.9924,1.0,0.0,0.0,0,41,0.6,0.1401,0.1575,0.8892,10,20

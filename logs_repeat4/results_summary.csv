@@ -1,0 +1,2 @@
+light,frames,hand_found_pct,proc_fps,camera_fps,mediapipe_ms_median,mediapipe_ms_p95,tp,fp,fn,tn,precision,recall,f1,f2,accuracy,specificity,stroke_breaks_per_min,stray_strokes_per_min,cues_missed,cues_total,guard_s,pinch_ratio_median,pinch_ratio_p90,open_ratio_p10,late_pen_downs,pinch_cues
+normal_right_moving,1444,93.07,16.25,16.3,13.61,15.12,301,1,209,536,0.9967,0.5902,0.7414,0.6426,0.7994,0.9981,8.71,0.0,2,41,0.6,0.1497,0.5458,0.409,19,20

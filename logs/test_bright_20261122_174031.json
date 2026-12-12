@@ -1,0 +1,196 @@
+{
+  "light": "bright",
+  "started": "20261122_174031",
+  "frames": 1445,
+  "settings": {
+    "PINCH_ENTER_RATIO": 0.16,
+    "PINCH_EXIT_RATIO": 0.23,
+    "PEN_DOWN_FRAMES": 2,
+    "PEN_UP_FRAMES": 2,
+    "HAND_LOST_GRACE": 3,
+    "DETECTION_CONF": 0.6,
+    "TRACKING_CONF": 0.5,
+    "HAND_MODEL_COMPLEXITY": 0,
+    "TRACK_SIZE": [
+      640,
+      360
+    ],
+    "CAMERA_INDEX": 0,
+    "CAMERA_SIZE": [
+      1280,
+      720
+    ],
+    "TARGET_FPS": 30,
+    "MIRROR_VIEW": true,
+    "smoothing": 0.5,
+    "EXPOSURE_MODE": "auto",
+    "EXPOSURE_VALUE": -8,
+    "FAST_TARGET": 125
+  },
+  "cue_schedule": [
+    [
+      "open",
+      3.0
+    ],
+    [
+      "pinch",
+      2.05
+    ],
+    [
+      "open",
+      1.81
+    ],
+    [
+      "pinch",
+      2.51
+    ],
+    [
+      "open",
+      1.7
+    ],
+    [
+      "pinch",
+      2.35
+    ],
+    [
+      "open",
+      2.11
+    ],
+    [
+      "pinch",
+      1.68
+    ],
+    [
+      "open",
+      2.31
+    ],
+    [
+      "pinch",
+      1.65
+    ],
+    [
+      "open",
+      2.21
+    ],
+    [
+      "pinch",
+      1.7
+    ],
+    [
+      "open",
+      1.73
+    ],
+    [
+      "pinch",
+      2.19
+    ],
+    [
+      "open",
+      2.76
+    ],
+    [
+      "pinch",
+      1.77
+    ],
+    [
+      "open",
+      1.91
+    ],
+    [
+      "pinch",
+      2.48
+    ],
+    [
+      "open",
+      2.93
+    ],
+    [
+      "pinch",
+      2.41
+    ],
+    [
+      "open",
+      2.16
+    ],
+    [
+      "pinch",
+      2.97
+    ],
+    [
+      "open",
+      1.67
+    ],
+    [
+      "pinch",
+      2.8
+    ],
+    [
+      "open",
+      2.01
+    ],
+    [
+      "pinch",
+      1.8
+    ],
+    [
+      "open",
+      1.76
+    ],
+    [
+      "pinch",
+      2.03
+    ],
+    [
+      "open",
+      2.74
+    ],
+    [
+      "pinch",
+      1.85
+    ],
+    [
+      "open",
+      2.41
+    ],
+    [
+      "pinch",
+      2.49
+    ],
+    [
+      "open",
+      2.12
+    ],
+    [
+      "pinch",
+      2.37
+    ],
+    [
+      "open",
+      1.69
+    ],
+    [
+      "pinch",
+      1.68
+    ],
+    [
+      "open",
+      1.89
+    ],
+    [
+      "pinch",
+      2.55
+    ],
+    [
+      "open",
+      2.2
+    ],
+    [
+      "pinch",
+      2.04
+    ],
+    [
+      "open",
+      2.42
+    ]
+  ]
+}
